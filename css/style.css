@@ -329,3 +329,9 @@ header  .authors {
     clear: both;
   }
 }
+
+/* Digits of equal width, so that the text after the dates of the news list starts at the same
+   position in each line. */
+.news-date {
+  font-variant-numeric: tabular-nums;
+}
